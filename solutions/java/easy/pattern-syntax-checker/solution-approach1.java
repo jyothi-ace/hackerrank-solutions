@@ -6,7 +6,7 @@
 // Platform    HackerRank
 // Language    java
 // Status      Accepted
-// Submitted   2026-12-29, 11:49 a.m.
+// Submitted   2026-12-29, 11:50 a.m.
 // ──────────────────────────────────────────────────
 
 import java.util.Scanner;
