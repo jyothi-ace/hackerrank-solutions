@@ -6,7 +6,7 @@
 // Platform    HackerRank
 // Language    java
 // Status      Accepted
-// Submitted   2026-12-29, 12:05 p.m.
+// Submitted   2026-12-29, 12:06 p.m.
 // ──────────────────────────────────────────────────
 
 import java.util.*;
